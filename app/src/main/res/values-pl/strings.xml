@@ -516,6 +516,11 @@
     <string name="settings_precache_tracks_summary">W pełni ładuj następne utwory z kolejki do pamięci cache w tle, aby pomijanie było natychmiastowe i odtwarzanie mogło przetrwać krótkie utraty sygnału</string>
     <string name="settings_precache_wifi_only">Wczytuj wcześniej tylko na Wi-Fi</string>
     <string name="settings_precache_wifi_only_summary">Wstrzymaj wcześniejsze wczytywanie na ograniczonym połączeniu</string>
+	<string name="settings_experimental_cover_art_cache_title">Stała pamięć podręczna okładek [Eksperymentalne]</string>
+    <string name="settings_experimental_cover_art_cache_summary">Zapisuj okładki jako lokalne pliki, według albumu. Obraz pozostaje dostępny offline po pobraniu utworów.</string>
+    <string name="settings_clear_cover_art_cache_title">Wyczyść pamięć podręczną okładek</string>
+    <string name="settings_clear_cover_art_cache_summary">Usuń pliki okładek zapisane w pamięci podręcznej</string>
+    <string name="settings_clear_cover_art_cache_summary_stats">Odpięte: %1$s · Przypięte: %2$s · Glide: %3$s</string>
     <string name="settings_system_equalizer_summary">Zmień ustawienia audio</string>
     <string name="settings_system_equalizer_title">Korektor systemowy</string>
     <string name="settings_github_link">https://github.com/eddyizm/tempus</string>
